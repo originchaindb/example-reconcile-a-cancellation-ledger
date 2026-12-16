@@ -1,0 +1,21 @@
+[
+  [
+    {
+      "booking": "Cabin1",
+      "balance": 0
+    },
+    {
+      "booking": "Cabin2",
+      "balance": 1
+    },
+    {
+      "booking": "Cabin3",
+      "balance": -1
+    }
+  ],
+  [
+    {
+      "booking": "Cabin3"
+    }
+  ]
+]

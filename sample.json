@@ -1,0 +1,22 @@
+[
+  {
+    "id": "A",
+    "booking": "Cabin1",
+    "delta": 1
+  },
+  {
+    "id": "B",
+    "booking": "Cabin1",
+    "delta": -1
+  },
+  {
+    "id": "C",
+    "booking": "Cabin2",
+    "delta": 1
+  },
+  {
+    "id": "D",
+    "booking": "Cabin3",
+    "delta": -1
+  }
+]
