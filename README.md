@@ -1,6 +1,6 @@
 # Reconcile a cancellation ledger
 
-**Cruise bookings** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3903) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#reconcile-a-cancellation-ledger)
+**Cruise bookings** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3903)
 
 **Can a cancellation arrive before the booking?** A cruise ledger receives bookings and reversals from different systems. A negative balance tells us a piece of the story might be missing.
 
